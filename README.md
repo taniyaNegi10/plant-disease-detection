@@ -1,6 +1,13 @@
+
 # 🌿 Plant Disease Detection Using Deep Learning
 
 An AI-powered web application that detects plant leaf diseases from uploaded images using **Deep Learning and Transfer Learning**. The application uses a MobileNetV2-based model to classify plant leaf images and provides prediction confidence, top-3 predictions, and Grad-CAM visualizations to help users understand the model's decision.
+
+## 🚀 Live Demo
+
+**Try the live application:** [LeafCheck – Plant Disease Detection](https://plant-disease-detection-e2vqnyy3dp2bq6cizrjhkh.streamlit.app/)
+
+Upload a plant leaf image or capture one using your camera to explore disease predictions, confidence scores, top-3 results, and Grad-CAM visualizations.
 
 ## 🚀 Project Overview
 
@@ -90,7 +97,7 @@ It is an interpretability aid, not proof that the predicted disease is correct.
 
 The Streamlit application supports both image upload and camera input.
 
-<!-- Add application screenshots here after capturing them -->
+[**Launch LeafCheck – Live Application**](https://plant-disease-detection-e2vqnyy3dp2bq6cizrjhkh.streamlit.app/)
 
 ## 📁 Project Structure
 
@@ -204,7 +211,6 @@ python src/gradcam.py
 - Improve generalization using diverse real-world leaf images.
 - Compare additional architectures such as ResNet50 and EfficientNet.
 - Explore model calibration and confidence reliability.
-- Deploy the application to a cloud platform.
 - Add multilingual disease information and more detailed treatment guidance.
 
 ## 👩‍💻 Author
